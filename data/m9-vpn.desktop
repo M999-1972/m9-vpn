@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=M9 VPN
+GenericName=VPN pessoal WireGuard
+Comment=Ligue e desligue a sua própria VPN (WireGuard) no seu servidor
+Exec=m9-vpn
+Icon=m9-vpn
+Terminal=false
+Categories=Network;Utility;
+Keywords=vpn;wireguard;privacidade;servidor;
+StartupNotify=true

@@ -1,0 +1,14 @@
+# Arquivos gerados na construção do pacote
+build/
+*.deb
+
+# Python
+__pycache__/
+*.pyc
+
+# NUNCA versionar configurações de cliente nem chaves:
+# elas contêm chaves privadas (são como senhas).
+*.conf
+*.key
+clientes/
+chaves/

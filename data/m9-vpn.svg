@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Escudo azul simples com buraco de fechadura -->
+  <path d="M64 6 L112 22 V60 C112 92 92 110 64 122 C36 110 16 92 16 60 V22 Z"
+        fill="#2f6fb2" stroke="#1d4e7e" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="64" cy="54" r="13" fill="#ffffff"/>
+  <path d="M57 62 L71 62 L76 88 L52 88 Z" fill="#ffffff"/>
+  <text x="64" y="112" text-anchor="middle" font-family="Sans" font-size="15" font-weight="bold" fill="#ffffff">VPN</text>
+</svg>
